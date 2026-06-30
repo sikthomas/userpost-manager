@@ -34,7 +34,7 @@ The application uses its own database and does not consume public APIs.
 
 ### Database
 
-* SQLite
+* Postgress
 
 ### Deployment
 
