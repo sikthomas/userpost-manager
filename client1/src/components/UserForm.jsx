@@ -99,7 +99,8 @@ export default function UserForm({ user, onSaved, onCancel }) {
         />
       </div>
 
-      <div className="entity-form__row">
+
+    
         <div className="field">
           <label htmlFor="user-city">City</label>
           <input
@@ -109,6 +110,11 @@ export default function UserForm({ user, onSaved, onCancel }) {
             onChange={(e) => update("address_city", e.target.value)}
             disabled={submitting}
           />
+          {errors.detail && (
+        <p className="field__error" role="alert">
+          {errors.detail.join(" ")}
+        </p>
+      )}
         </div>
 
         <div className="field">
@@ -120,8 +126,13 @@ export default function UserForm({ user, onSaved, onCancel }) {
             onChange={(e) => update("address_street", e.target.value)}
             disabled={submitting}
           />
+          {errors.detail && (
+        <p className="field__error" role="alert">
+          {errors.detail.join(" ")}
+        </p>
+      )}
         </div>
-      </div>
+ 
 
       {errors.detail && (
         <p className="field__error" role="alert">
