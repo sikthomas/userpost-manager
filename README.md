@@ -135,7 +135,7 @@ python manage.py seed_data
 This inserts:
 
 * 5 sample users
-* 4 sample posts per user
+* 2 sample posts per user
 
 If seeding is skipped, the application starts with an empty database and users/posts can be created through the API.
 
