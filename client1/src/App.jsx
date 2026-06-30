@@ -152,11 +152,8 @@ export default function App() {
     <div className="app">
       <header className="app__header">
         <div className="app__header-inner">
-          <span className="app__header-icon" aria-hidden="true">
-            📋
-          </span>
           <div>
-            <h1>User Dashboard &amp; Post Manager</h1>
+            <h1>User Dashboard &amp; Post Manager System</h1>
             <p>Browse users, review activity, and publish new posts</p>
           </div>
         </div>

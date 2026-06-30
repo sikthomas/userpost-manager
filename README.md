@@ -1,3 +1,4 @@
+
 # User Dashboard & Post Manager
 
 A small full-stack app: a Django REST API backend (`/server`) and a React
@@ -7,7 +8,7 @@ trying out the API and frontend.
 
 ## Quick start
 
-```bash
+
 # 1. Backend
 cd server
 python3 -m venv venv && source venv/bin/activate
@@ -20,7 +21,7 @@ python manage.py runserver 8000
 cd client
 npm install
 npm run dev
-```
+
 
 Open `http://localhost:5173`. The frontend talks to the backend at
 `http://127.0.0.1:8000/api` by default (see `client/.env.development`).
@@ -42,3 +43,7 @@ The two halves deploy independently:
 After both are live, update `CORS_ALLOWED_ORIGINS` on Render to include
 your Vercel domain, and `VITE_API_BASE_URL` on Vercel to point at your
 Render domain.
+
+# userpost-manager
+Web based application for managing users and posts
+
