@@ -40,10 +40,10 @@ export default function ProfileCard({ user, status, onRetry, onCreatePost, onEdi
             + Create post
           </button>
           <button type="button" className="btn btn--secondary" onClick={onEdit}>
-            Edit
+            Edit User
           </button>
           <button type="button" className="btn btn--danger" onClick={onDelete}>
-            Delete
+            Delete User
           </button>
         </div>
       </div>

@@ -19,7 +19,7 @@ export default function Sidebar({
           className="btn btn--primary btn--sm"
           onClick={onNewUser}
         >
-          + New
+          + New User
         </button>
       </div>
 
